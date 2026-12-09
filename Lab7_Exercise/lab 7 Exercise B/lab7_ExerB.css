@@ -1,0 +1,302 @@
+/* Smooth scrolling for internal anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #222222;
+    background-color: #f8f9fa;
+}
+
+/* ==========================================
+   2. Fixed Side Navigation
+   ========================================== */
+.sidenav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 170px;
+    height: 100%;
+    background-color: #111827;
+    padding-top: 24px;
+    z-index: 1000;
+}
+
+.sidenav a {
+    display: block;
+    color: #f3f4f6;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease, padding-left 0.3s ease;
+}
+
+/* Hover effect for side navigation */
+.sidenav a:hover {
+    background-color: #ef4444;
+    color: #ffffff;
+    padding-left: 28px;
+}
+
+/* Push main content right so fixed navigation never covers content */
+.main-content {
+    margin-left: 170px;
+}
+
+/* ==========================================
+   1. Banner with Transparent Overlay Text
+   ========================================== */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 360px;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    padding: 24px 36px;
+    border-radius: 8px;
+    text-align: center;
+    width: 80%;
+    max-width: 650px;
+}
+
+.banner-overlay h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.2rem;
+}
+
+.banner-overlay p {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+/* Standard Section Container */
+.section-box {
+    padding: 40px 32px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* ==========================================
+   3. Coach Profile Card
+   ========================================== */
+.profile-card {
+    background-color: #ffffff;
+    max-width: 380px;
+    margin: 20px auto;
+    padding: 28px 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Round profile image */
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ef4444;
+    margin-bottom: 12px;
+}
+
+.profile-card h3 {
+    margin: 8px 0 4px 0;
+    font-size: 1.4rem;
+}
+
+.coach-title {
+    color: #ef4444;
+    font-weight: bold;
+    margin: 0 0 12px 0;
+    font-size: 0.95rem;
+}
+
+.coach-bio {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #4b5563;
+    margin-bottom: 18px;
+}
+
+/* Social media links row */
+.social-links {
+    margin-bottom: 20px;
+}
+
+.social-links a {
+    display: inline-block;
+    margin: 0 8px;
+    color: #111827;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.social-links a:hover {
+    color: #ef4444;
+    text-decoration: underline;
+}
+
+/* Contact button inside profile card */
+.contact-btn {
+    display: inline-block;
+    width: 100%;
+    padding: 12px;
+    background-color: #111827;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.contact-btn:hover {
+    background-color: #ef4444;
+}
+
+/* ==========================================
+   4 & 5. Form on Image + Progress Bar
+   ========================================== */
+.join-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("join_bg.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 50px 24px;
+}
+
+.form-wrapper {
+    background-color: rgba(255, 255, 255, 0.95);
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.form-wrapper h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+/* Progress Bar Styling */
+.progress-container {
+    width: 100%;
+    height: 26px;
+    background-color: #e5e7eb;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #16a34a;
+    color: #ffffff;
+    font-weight: bold;
+    line-height: 26px;
+    text-align: center;
+    transition: width 0.3s ease;
+}
+
+.status-text {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #374151;
+    text-align: center;
+    margin: 0 0 18px 0;
+}
+
+.status-ready {
+    color: #16a34a;
+}
+
+/* Form Inputs */
+form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+#submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #ef4444;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#submit-btn:hover {
+    background-color: #dc2626;
+}
+
+/* ==========================================
+   Responsive Media Query (< 768px)
+   ========================================== */
+@media screen and (max-width: 767px) {
+    .sidenav {
+        width: 110px;
+    }
+
+    .sidenav a {
+        padding: 12px 10px;
+        font-size: 0.9rem;
+    }
+
+    .main-content {
+        margin-left: 110px;
+    }
+
+    .banner-overlay {
+        width: 92%;
+        padding: 16px;
+    }
+
+    .banner-overlay h1 {
+        font-size: 1.5rem;
+    }
+
+    .join-section {
+        padding: 25px 12px;
+    }
+
+    .form-wrapper {
+        width: 100%;
+        padding: 18px;
+    }
+}

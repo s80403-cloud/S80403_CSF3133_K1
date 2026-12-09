@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+    <!--
+        Error 1 (Line 8): .banner has position: static instead of position: relative, breaking absolute positioning of .banner-text.
+        Error 2 (Line 12): .banner-text uses rgb(0, 0, 0) instead of rgba(0, 0, 0, 0.5) for a transparent background.
+        Error 3 (Line 34): document.getElementsByClassName("slides") should be "slide" to match the HTML class name.
+        Error 4 (Line 40): slides[slideIndex] causes an out-of-bounds error; should be slides[slideIndex - 1].
+        Error 5 (Line 41): setTimeout(showSlides(), 3000) executes immediately instead of passing the function reference showSlides.
+        Error 6 (Line 46): document.getElementById("Join") does not match id="join" (case-sensitive).
+        Error 7 (Line 47): if (progress <= 100) allows progress to reach 110%; should be if (progress < 100).
+        Error 8 (Line 49): style.width = progress is missing the "%" unit (should be progress + "%").
+        Error 9 (Line 53): document.querySelector("collapsible") is missing the class dot selector (".collapsible").
+        Error 10 (Line 56): if (panel.style.display = "block") uses assignment (=) instead of comparison (===).
+        Error 11 (Line 55): Inline panel.style.display is initially empty when defined via CSS; toggle must account for initial hidden state.
+    -->
+
+    <!-- Fixed left-side navigation bar -->
+    <nav class="sidenav">
+        <a href="#banner-section">Home</a>
+        <a href="#gallery-section">Gallery</a>
+        <a href="#register-section">Register</a>
+        <a href="#faq-section">FAQ</a>
+    </nav>
+
+    <!-- Main page content wrapper offset from the fixed sidebar -->
+    <main class="main-content">
+        <!-- Banner Section with semi-transparent overlay text -->
+        <section id="banner-section" class="banner">
+            <img src="1.jpg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </section>
+
+        <!-- Automatic Slideshow Section -->
+        <section id="gallery-section" class="section-box">
+            <h2>Past Event Highlights</h2>
+            <div class="slide"><img src="2.jpg" alt="Beach clean-up"></div>
+            <div class="slide"><img src="3.jpg" alt="Tree planting"></div>
+            <div class="slide"><img src="4.jpeg" alt="Recycling booth"></div>
+        </section>
+
+        <!-- Volunteer Progress Bar Section -->
+        <section id="register-section" class="section-box">
+            <h2>Volunteer Registration Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar">0%</div>
+            </div>
+            <p id="status-msg" class="status-message"></p>
+            <button type="button" id="join">Join as Volunteer</button>
+            <button type="button" id="reset">Reset</button>
+        </section>
+
+        <!-- Frequently Asked Questions (Collapsible Accordion) Section -->
+        <section id="faq-section" class="section-box">
+            <h2>Frequently Asked Questions</h2>
+
+            <button type="button" class="collapsible">Who can join?</button>
+            <div class="content"><p>All UMT students are welcome.</p></div>
+
+            <button type="button" class="collapsible">What should volunteers bring?</button>
+            <div class="content"><p>Please bring a reusable water bottle, sun protection, and comfortable closed-toe shoes.</p></div>
+
+            <button type="button" class="collapsible">Will e-certificates and merit points be provided?</button>
+            <div class="content"><p>Yes, all registered participants who complete the event will receive MyStar merit points and an official e-certificate.</p></div>
+        </section>
+    </main>
+
+    <!-- Link to external JavaScript file -->
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>

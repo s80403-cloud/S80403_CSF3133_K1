@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+    <!-- Fixed Left Side Navigation -->
+    <nav class="sidenav">
+        <a href="#banner">Home</a>
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main Content Wrapper (offset to prevent sidebar overlap) -->
+    <main class="main-content">
+        <!-- 1. Transparent Image Text Banner -->
+        <header id="banner" class="banner">
+            <img src="5.jpeg" alt="Students working out at KampusFit">
+            <div class="banner-overlay">
+                <h1>KampusFit Club</h1>
+                <p>Train Smart. Stay Strong. Build Your Campus Fitness Community.</p>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="section-box">
+            <h2>About KampusFit</h2>
+            <p>
+                KampusFit is the official student fitness and wellness club dedicated to helping
+                university students stay active, build strength, and maintain a healthy lifestyle
+                between lectures. Whether you are a beginner or an experienced athlete, our weekly
+                group sessions fit every fitness level.
+            </p>
+        </section>
+
+        <!-- 3. Coach Profile Card Section -->
+        <section id="coach" class="section-box">
+            <h2>Meet Your Head Coach</h2>
+            <div class="profile-card">
+                <img src="6.jpeg" alt="Coach Amirul Hakim" class="profile-img">
+                <h3>Coach Amirul Hakim</h3>
+                <p class="coach-title">Certified Strength &amp; Conditioning Specialist</p>
+                <p class="coach-bio">
+                    With over 6 years of coaching experience in campus athletics and functional
+                    training, Coach Amirul leads beginner-friendly workouts tailored for busy students.
+                </p>
+                <!-- Three Social Media Links -->
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+                <a href="#join" class="contact-btn">Contact</a>
+            </div>
+        </section>
+
+        <!-- 4 & 5. Form on Image + Progress Bar Section -->
+        <section id="join" class="join-section">
+            <div class="form-wrapper">
+                <h2>Join KampusFit Today</h2>
+
+                <!-- Progress Bar -->
+                <div class="progress-container">
+                    <div class="progress-bar" id="form-bar">0%</div>
+                </div>
+                <p id="progress-status" class="status-text">Complete all 4 fields to unlock submission.</p>
+
+                <!-- Membership Sign-Up Form -->
+                <form id="membership-form" action="#" method="post">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+                    <label for="email">E-mail Address</label>
+                    <input type="email" id="email" name="email" placeholder="example@ocean.umt.edu.my" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="e.g., 012-3456789" required>
+
+                    <label for="activity">Preferred Activity</label>
+                    <select id="activity" name="activity" required>
+                        <option value="">-- Select an activity --</option>
+                        <option value="hiit">HIIT &amp; Cardio Conditioning</option>
+                        <option value="strength">Strength &amp; Weight Training</option>
+                        <option value="yoga">Mobility &amp; Yoga Flow</option>
+                        <option value="cycling">Outdoor Campus Cycling</option>
+                    </select>
+
+                    <button type="submit" id="submit-btn">Submit Membership</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Link to external JavaScript file -->
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>
