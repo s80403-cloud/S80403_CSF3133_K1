@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 7 - Interactive Homepage</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Social Media & UI Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- 3. SIDE NAVIGATION -->
+    <nav class="sidenav">
+        <a href="#hero" title="Home"><i class="fas fa-home"></i><span>Home</span></a>
+        <a href="#portal" title="Login"><i class="fas fa-user-lock"></i><span>Login</span></a>
+        <a href="#gallery" title="Slideshow"><i class="fas fa-images"></i><span>Gallery</span></a>
+        <a href="#profile" title="Profile & Skills"><i class="fas fa-id-card"></i><span>Profile</span></a>
+        <a href="#faq" title="FAQ"><i class="fas fa-question-circle"></i><span>FAQ</span></a>
+    </nav>
+
+    <main class="main-content">
+        
+        <!-- 1. TRANSPARENT IMAGE TEXT (Hero Section) -->
+        <section id="hero" class="hero-section">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1400&q=80" alt="Workspace Background" class="hero-bg">
+            <div class="transparent-text-box">
+                <h1>Crafting Interactive Web Experiences</h1>
+                <p>Exploring modern front-end design with HTML5, CSS3, and Vanilla JavaScript.</p>
+            </div>
+        </section>
+
+        <!-- 2. FORM ON IMAGE -->
+        <section id="portal" class="section-container">
+            <h2 class="section-title">Member Access Portal</h2>
+            <div class="form-bg-container">
+                <form class="overlay-form" id="loginForm">
+                    <h3>Sign In</h3>
+                    <label for="email"><b>Email</b></label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+
+                    <label for="psw"><b>Password</b></label>
+                    <input type="password" id="psw" placeholder="Enter your password" required>
+
+                    <button type="submit" class="btn-submit">Login</button>
+                    <p id="formMessage" class="form-feedback"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- 4. AUTOMATIC SLIDESHOW -->
+        <section id="gallery" class="section-container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="slideshow-container">
+                <div class="mySlides fade">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80" alt="Web App Development">
+                    <div class="slide-caption">01 / 03 — Responsive Web Applications</div>
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1000&q=80" alt="Clean Code Architecture">
+                    <div class="slide-caption">02 / 03 — Clean Front-End Architecture</div>
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1000&q=80" alt="UI UX Design">
+                    <div class="slide-caption">03 / 03 — Interactive UI/UX Design</div>
+                </div>
+
+                <!-- Slideshow Indicator Dots -->
+                <div class="dots-container">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PROFILE CARD & 6. PROGRESS BAR -->
+        <section id="profile" class="section-container split-grid">
+            <!-- Profile Card -->
+            <div class="profile-card">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=500&q=80" alt="Profile Avatar" class="profile-img">
+                <h3>Alex Morgan</h3>
+                <p class="role-title">Front-End Web Developer</p>
+                <p class="bio">Passionate about building accessible, responsive, and engaging web applications.</p>
+                <div class="social-icons">
+                    <a href="#profile" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#profile" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#profile" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#profile" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- Progress Bars -->
+            <div class="skills-box">
+                <h3>Technical Skill Progress</h3>
+                <p>Click the button below to animate current proficiency levels:</p>
+
+                <div class="skill-item">
+                    <span>HTML5 & Semantic Structure</span>
+                    <div class="progress-bg">
+                        <div class="progress-fill" data-target="95%">0%</div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <span>CSS3, Flexbox & Grid</span>
+                    <div class="progress-bg">
+                        <div class="progress-fill" data-target="88%">0%</div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <span>JavaScript (DOM & Interactivity)</span>
+                    <div class="progress-bg">
+                        <div class="progress-fill" data-target="80%">0%</div>
+                    </div>
+                </div>
+
+                <button id="animateSkillsBtn" class="btn-action">Load Skill Progress</button>
+            </div>
+        </section>
+
+        <!-- 7. COLLAPSIBLE SECTION -->
+        <section id="faq" class="section-container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+
+            <button class="collapsible">
+                <span><i class="fas fa-code"></i> What technologies were used in this project?</span>
+                <i class="fas fa-chevron-down arrow"></i>
+            </button>
+            <div class="collapsible-content">
+                <p>This homepage is built using semantic HTML5, external CSS3 (Flexbox, Grid, and keyframe animations), and vanilla JavaScript without heavy frameworks.</p>
+            </div>
+
+            <button class="collapsible">
+                <span><i class="fas fa-mobile-alt"></i> Is this layout mobile-responsive?</span>
+                <i class="fas fa-chevron-down arrow"></i>
+            </button>
+            <div class="collapsible-content">
+                <p>Yes! Using CSS media queries, the side navigation adapts to smaller screens, and grid sections stack cleanly on mobile devices.</p>
+            </div>
+
+            <button class="collapsible">
+                <span><i class="fas fa-folder-open"></i> How is the project structured for submission?</span>
+                <i class="fas fa-chevron-down arrow"></i>
+            </button>
+            <div class="collapsible-content">
+                <p>All files are neatly separated into <code>index.html</code>, <code>style.css</code>, and <code>script.js</code> inside the <code>Lab7_Project</code> directory.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
